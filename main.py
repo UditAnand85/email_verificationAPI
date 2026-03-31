@@ -51,3 +51,6 @@ def fetch_emails(user,password):
 def validate_api(user: UserInput):
     result = fetch_emails(user.email, user.password)
     return {"status": result}
+@app.get("/health")
+def health():
+    return {"status": "alive"}
