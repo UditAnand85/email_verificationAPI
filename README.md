@@ -1,1 +1,1 @@
-# email_verificationAPI
+# Email verificaition API
